@@ -318,7 +318,8 @@ button { font: inherit; }
 .site-footer { background: var(--green-ft); color: #e7efe6; padding: 22px 0; }
 .site-footer__inner { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; justify-content: space-between; }
 .site-footer__logo img { width: 130px; height: auto; }
-.footer-nav, .footer-legal { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .84rem; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .84rem; }
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 22px; width: 100%; margin: 0; padding-top: 14px; border-top: 1px solid rgba(231,239,230,.22); font-size: .84rem; text-align: center; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { color: #ffb48f; }
 .site-footer__copy { margin: 0; font-size: .84rem; }
