@@ -1,0 +1,24 @@
+# Pack Labs by Curry Nation
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# AI search & answer engines are welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://packlabs.currynation.in/sitemap.xml
