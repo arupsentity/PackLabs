@@ -505,7 +505,7 @@ html:not(.js) .hero-carousel__dots { display: none; }
 /* ---- attention band ---- */
 .attn { display: grid; grid-template-columns: 1fr minmax(0, 1.25fr) 1fr; grid-template-rows: auto auto; position: relative; overflow: hidden; }
 .attn__band { grid-column: 1 / -1; grid-row: 2; background: #f15a22; background: linear-gradient(100deg, #f15a22, #f26a24 60%, #f15a22); }
-.attn__t { grid-column: 1; grid-row: 1; align-self: end; color: #1b4822; text-transform: uppercase; font-weight: 700; font-size: clamp(1.5rem, 2.85vw, 3.4rem); line-height: 1.12; margin: 0; padding: 0 0 clamp(16px, 2vw, 30px) clamp(20px, 4.5vw, 88px); position: relative; z-index: 1; }
+.attn__t { grid-column: 1; grid-row: 1; align-self: end; color: #1b4822; text-transform: uppercase; font-weight: 700; font-size: clamp(1.5rem, 2.85vw, 3.4rem); line-height: 1.12; margin: 0; padding: 0 0 clamp(16px, 2vw, 30px) max(calc((100vw - var(--wrap)) / 2 + clamp(16px, 4vw, 40px)), clamp(16px, 4vw, 40px)); position: relative; z-index: 1; }
 .attn__t em { font-style: normal; color: var(--orange); font-weight: 800; }
 .attn__pouch { grid-column: 2; grid-row: 1 / span 2; align-self: end; position: relative; z-index: 2; container-type: inline-size; margin-top: clamp(20px, 4vw, 60px); }
 .attn__pouch img { width: 100%; display: block; }
