@@ -496,11 +496,7 @@ html:not(.js) .hero-carousel__dots { display: none; }
 
 /* ---- about ---- */
 .h-about { position: relative; padding: clamp(50px, 7vw, 100px) 0 clamp(40px, 5vw, 70px); overflow: hidden; }
-.h-about__text { max-width: 800px; position: relative; z-index: 1; margin-inline: auto; text-align: center; }
-.h-about__t::after { left: 50%; transform: translateX(-50%); }
-.h-about__p { margin-left: auto; margin-right: auto; }
-.h-about__pills { text-align: center; }
-.h-about__text > .btn { margin-inline: auto; }
+.h-about__text { max-width: 800px; position: relative; z-index: 1; }
 .h-about__t { color: #1b4822; font-weight: 700; text-transform: uppercase; font-size: clamp(1.9rem, 3.5vw, 4.4rem); line-height: 1.05; margin: 0 0 .5em; padding-bottom: .45em; position: relative; }
 .h-about__t::after { content: ''; position: absolute; left: 0; bottom: 0; width: 5.2em; max-width: 100%; height: 6px; background: var(--orange); font-size: .66em; }
 .h-about__t em { color: var(--orange); font-style: italic; font-weight: 900; }
