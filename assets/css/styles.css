@@ -296,6 +296,9 @@ button { font: inherit; }
 .form__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
 .form .span-2 { grid-column: span 2; }
 .form input, .form textarea { width: 100%; font: inherit; font-size: .92rem; padding: 12px 14px; border: 1.5px solid #b9b9b2; border-radius: 4px; background: #fff; color: var(--ink); transition: border-color .2s; }
+.form select { width: 100%; min-height: 49px; font: inherit; font-size: .92rem; padding: 12px 14px; border: 1.5px solid #b9b9b2; border-radius: 4px; background: #fff; color: var(--ink); transition: border-color .2s; }
+.form select:focus { outline: none; border-color: var(--orange); }
+.form select:invalid { color: #8a8a84; }
 .form textarea { resize: vertical; min-height: 130px; }
 .form input:focus, .form textarea:focus { outline: none; border-color: var(--orange); }
 .form [aria-invalid='true'] { border-color: #c0392b; }
