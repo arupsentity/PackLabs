@@ -67,7 +67,7 @@
           .then(function (r) { if (!r.ok) throw new Error(); form.reset(); msg.className = 'form__msg ok'; msg.textContent = 'Thank you! We will get back to you shortly.'; })
           .catch(function () { msg.className = 'form__msg err'; msg.textContent = 'Something went wrong. Please email us directly.'; });
       } else {
-        var body = ['Name: ' + data.get('name'), 'Email: ' + data.get('email'), 'Company: ' + (data.get('company') || '-'), data.get('phone') ? 'Phone: ' + data.get('phone') : '', '', 'Project details:', data.get('details')].filter(function (x) { return x !== ''; }).join('\n');
+        var body = ['Name: ' + data.get('name'), 'Email: ' + data.get('email'), 'Company: ' + (data.get('company') || '-'), data.get('phone') ? 'Phone: ' + data.get('phone') : '', data.get('category_product') ? 'Category / Product: ' + data.get('category_product') : '', data.get('connect_time') ? 'Preferred time to connect: ' + data.get('connect_time') : '', '', 'Project details:', data.get('details')].filter(function (x) { return x !== ''; }).join('\n');
         window.location.href = 'mailto:' + form.getAttribute('data-email') + '?subject=' + encodeURIComponent('Project enquiry from ' + data.get('name')) + '&body=' + encodeURIComponent(body);
         msg.className = 'form__msg ok'; msg.textContent = 'Opening your email app to send the enquiry…';
       }
